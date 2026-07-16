@@ -239,5 +239,5 @@ Then open your browser at `http://localhost:6006`.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/mazenh-elhusseiny/)
-- [Email](mazenh.elhusseiny@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-gamal-64a884279/)
+- [Email](mohamedgr148@gmail.com)
